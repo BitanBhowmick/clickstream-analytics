@@ -1,0 +1,675 @@
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T04:07:31Z", "page": "/search", "device": "mobile", "duration_sec": 182, "scroll_depth": 0.5}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T04:10:18Z", "page": "/search", "device": "mobile", "duration_sec": 103, "scroll_depth": 0.52}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T04:18:16Z", "page": "/products", "device": "tablet", "duration_sec": 29, "scroll_depth": 0.37}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T04:20:36Z", "page": "/search", "device": "tablet", "duration_sec": 55, "scroll_depth": 0.83}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T04:21:31Z", "page": "/products", "device": "tablet", "duration_sec": 262, "scroll_depth": 0.83}
+{"event_type": "login", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T04:30:37Z", "device": "tablet", "browser": "Edge", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T04:32:14Z", "page": "/settings", "device": "mobile", "duration_sec": 178, "scroll_depth": 0.93}
+{"event_type": "login", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T04:36:20Z", "device": "mobile", "browser": "Chrome", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T04:37:21Z", "page": "/promotions", "device": "tablet", "duration_sec": 144, "scroll_depth": 0.16}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T04:39:19Z", "page": "/orders", "device": "tablet", "duration_sec": 191, "scroll_depth": 0.97}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T04:56:18Z", "page": "/settings", "device": "mobile", "duration_sec": 204, "scroll_depth": 0.96}
+{"event_type": "logout", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T05:06:50Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T05:08:11Z", "page": "/products", "device": "mobile", "duration_sec": 107, "scroll_depth": 0.24}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T05:27:13Z", "page": "/help", "device": "tablet", "duration_sec": 182, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T05:51:14Z", "page": "/promotions", "device": "tablet", "duration_sec": 52, "scroll_depth": 0.75}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001060", "timestamp": "2026-04-03T05:51:54Z", "page": "/orders", "device": "mobile", "duration_sec": 87, "scroll_depth": 0.66}
+{"event_type": "logout", "user_id": "user_028", "session_id": "sess_001048", "timestamp": "2026-04-03T05:52:19Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "logout", "user_id": "user_002", "session_id": "sess_001047", "timestamp": "2026-04-03T07:02:29Z", "device": "tablet", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_016", "session_id": "sess_001071", "timestamp": "2026-04-03T07:03:19Z", "page": "/dashboard", "device": "mobile", "duration_sec": 226, "scroll_depth": 0.16}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001047", "timestamp": "2026-04-03T07:07:21Z", "page": "/products", "device": "tablet", "duration_sec": 91, "scroll_depth": 0.12}
+{"event_type": "page_view", "user_id": "user_017", "session_id": "sess_001026", "timestamp": "2026-04-03T07:09:44Z", "page": "/search", "device": "mobile", "duration_sec": 173, "scroll_depth": 0.91}
+{"event_type": "login", "user_id": "user_011", "session_id": "sess_001074", "timestamp": "2026-04-03T07:09:56Z", "device": "tablet", "browser": "Edge", "country": "DE", "status": "failed"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T07:11:35Z", "page": "/dashboard", "device": "tablet", "duration_sec": 160, "scroll_depth": 0.9}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001047", "timestamp": "2026-04-03T07:15:41Z", "page": "/checkout", "device": "tablet", "duration_sec": 164, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T07:19:31Z", "page": "/cart", "device": "desktop", "duration_sec": 226, "scroll_depth": 0.76}
+{"event_type": "page_view", "user_id": "user_016", "session_id": "sess_001071", "timestamp": "2026-04-03T07:20:56Z", "page": "/dashboard", "device": "mobile", "duration_sec": 38, "scroll_depth": 0.8}
+{"event_type": "login", "user_id": "user_002", "session_id": "sess_001047", "timestamp": "2026-04-03T07:22:22Z", "device": "tablet", "browser": "Firefox", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T07:22:42Z", "page": "/promotions", "device": "desktop", "duration_sec": 54, "scroll_depth": 0.85}
+{"event_type": "logout", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T07:22:51Z", "device": "tablet", "reason": "session_timeout"}
+{"event_type": "login", "user_id": "user_016", "session_id": "sess_001071", "timestamp": "2026-04-03T07:28:37Z", "device": "mobile", "browser": "Edge", "country": "CA", "status": "success"}
+{"event_type": "page_view", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T07:31:28Z", "page": "/help", "device": "desktop", "duration_sec": 203, "scroll_depth": 0.53}
+{"event_type": "logout", "user_id": "user_016", "session_id": "sess_001071", "timestamp": "2026-04-03T07:35:03Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "login", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T07:38:24Z", "device": "desktop", "browser": "Chrome", "country": "DE", "status": "success"}
+{"event_type": "login", "user_id": "user_006", "session_id": "sess_001003", "timestamp": "2026-04-03T07:39:21Z", "device": "mobile", "browser": "Safari", "country": "SG", "status": "failed"}
+{"event_type": "page_view", "user_id": "user_017", "session_id": "sess_001026", "timestamp": "2026-04-03T07:41:40Z", "page": "/settings", "device": "mobile", "duration_sec": 5, "scroll_depth": 0.94}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T07:42:31Z", "page": "/checkout", "device": "tablet", "duration_sec": 256, "scroll_depth": 0.55}
+{"event_type": "login", "user_id": "user_017", "session_id": "sess_001026", "timestamp": "2026-04-03T07:46:16Z", "device": "mobile", "browser": "Chrome", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T07:48:02Z", "page": "/help", "device": "tablet", "duration_sec": 225, "scroll_depth": 0.89}
+{"event_type": "login", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T07:48:33Z", "device": "tablet", "browser": "Chrome", "country": "CA", "status": "success"}
+{"event_type": "page_view", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T07:49:25Z", "page": "/cart", "device": "desktop", "duration_sec": 150, "scroll_depth": 0.68}
+{"event_type": "page_view", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T07:49:55Z", "page": "/cart", "device": "desktop", "duration_sec": 209, "scroll_depth": 0.18}
+{"event_type": "logout", "user_id": "user_017", "session_id": "sess_001026", "timestamp": "2026-04-03T08:00:32Z", "device": "mobile", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T08:01:01Z", "page": "/promotions", "device": "desktop", "duration_sec": 290, "scroll_depth": 0.68}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T08:03:01Z", "page": "/profile", "device": "tablet", "duration_sec": 28, "scroll_depth": 0.22}
+{"event_type": "page_view", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T08:05:29Z", "page": "/cart", "device": "desktop", "duration_sec": 250, "scroll_depth": 0.51}
+{"event_type": "page_view", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T08:05:48Z", "page": "/promotions", "device": "desktop", "duration_sec": 221, "scroll_depth": 0.83}
+{"event_type": "login", "user_id": "user_021", "session_id": "sess_001066", "timestamp": "2026-04-03T08:06:34Z", "device": "desktop", "browser": "Firefox", "country": "IN", "status": "success"}
+{"event_type": "logout", "user_id": "user_019", "session_id": "sess_001057", "timestamp": "2026-04-03T08:11:27Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_027", "session_id": "sess_001039", "timestamp": "2026-04-03T08:11:31Z", "page": "/profile", "device": "tablet", "duration_sec": 130, "scroll_depth": 0.13}
+{"event_type": "page_view", "user_id": "user_021", "session_id": "sess_001066", "timestamp": "2026-04-03T08:12:15Z", "page": "/products", "device": "desktop", "duration_sec": 126, "scroll_depth": 0.54}
+{"event_type": "page_view", "user_id": "user_027", "session_id": "sess_001039", "timestamp": "2026-04-03T08:16:19Z", "page": "/dashboard", "device": "tablet", "duration_sec": 246, "scroll_depth": 0.21}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T08:18:27Z", "page": "/orders", "device": "desktop", "duration_sec": 143, "scroll_depth": 0.73}
+{"event_type": "logout", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T08:18:47Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T08:21:02Z", "page": "/promotions", "device": "desktop", "duration_sec": 236, "scroll_depth": 0.39}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T08:26:23Z", "page": "/checkout", "device": "desktop", "duration_sec": 98, "scroll_depth": 0.45}
+{"event_type": "page_view", "user_id": "user_021", "session_id": "sess_001066", "timestamp": "2026-04-03T08:26:57Z", "page": "/orders", "device": "desktop", "duration_sec": 170, "scroll_depth": 0.33}
+{"event_type": "page_view", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T08:26:58Z", "page": "/dashboard", "device": "desktop", "duration_sec": 44, "scroll_depth": 0.32}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T08:27:08Z", "page": "/cart", "device": "tablet", "duration_sec": 164, "scroll_depth": 0.74}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:28:18Z", "page": "/help", "device": "mobile", "duration_sec": 139, "scroll_depth": 0.59}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T08:28:20Z", "page": "/products", "device": "tablet", "duration_sec": 197, "scroll_depth": 0.5}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T08:29:12Z", "page": "/checkout", "device": "desktop", "duration_sec": 139, "scroll_depth": 0.73}
+{"event_type": "login", "user_id": "user_027", "session_id": "sess_001039", "timestamp": "2026-04-03T08:29:45Z", "device": "tablet", "browser": "Firefox", "country": "SG", "status": "success"}
+{"event_type": "logout", "user_id": "user_027", "session_id": "sess_001039", "timestamp": "2026-04-03T08:31:04Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T08:32:03Z", "page": "/settings", "device": "tablet", "duration_sec": 205, "scroll_depth": 0.34}
+{"event_type": "logout", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T08:32:43Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T08:32:58Z", "page": "/orders", "device": "desktop", "duration_sec": 191, "scroll_depth": 0.9}
+{"event_type": "login", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:34:50Z", "device": "mobile", "browser": "Firefox", "country": "DE", "status": "success"}
+{"event_type": "page_view", "user_id": "user_027", "session_id": "sess_001039", "timestamp": "2026-04-03T08:35:47Z", "page": "/profile", "device": "tablet", "duration_sec": 242, "scroll_depth": 0.3}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:35:50Z", "page": "/checkout", "device": "mobile", "duration_sec": 182, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T08:36:07Z", "page": "/orders", "device": "desktop", "duration_sec": 12, "scroll_depth": 0.75}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:36:11Z", "page": "/settings", "device": "mobile", "duration_sec": 283, "scroll_depth": 0.41}
+{"event_type": "page_view", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T08:36:57Z", "page": "/help", "device": "desktop", "duration_sec": 113, "scroll_depth": 0.63}
+{"event_type": "login", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T08:37:52Z", "device": "desktop", "browser": "Safari", "country": "GB", "status": "success"}
+{"event_type": "logout", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:39:18Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_021", "session_id": "sess_001066", "timestamp": "2026-04-03T08:39:20Z", "page": "/cart", "device": "desktop", "duration_sec": 97, "scroll_depth": 0.12}
+{"event_type": "error", "user_id": "user_021", "session_id": "sess_001066", "timestamp": "2026-04-03T08:39:20Z", "page": "/cart", "device": "desktop", "error_code": 500, "error_msg": "Payment gateway timeout"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T08:39:43Z", "page": "/promotions", "device": "tablet", "duration_sec": 185, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:39:54Z", "page": "/cart", "device": "mobile", "duration_sec": 191, "scroll_depth": 0.8}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001046", "timestamp": "2026-04-03T08:42:35Z", "page": "/products", "device": "tablet", "duration_sec": 281, "scroll_depth": 0.61}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:44:24Z", "page": "/checkout", "device": "mobile", "duration_sec": 188, "scroll_depth": 0.75}
+{"event_type": "login", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T08:45:25Z", "device": "desktop", "browser": "Edge", "country": "CA", "status": "success"}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:45:28Z", "page": "/dashboard", "device": "mobile", "duration_sec": 291, "scroll_depth": 0.37}
+{"event_type": "login", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T08:46:55Z", "device": "desktop", "browser": "Edge", "country": "SG", "status": "success"}
+{"event_type": "login", "user_id": "user_032", "session_id": "sess_001037", "timestamp": "2026-04-03T08:47:34Z", "device": "mobile", "browser": "Edge", "country": "GB", "status": "failed"}
+{"event_type": "page_view", "user_id": "user_021", "session_id": "sess_001066", "timestamp": "2026-04-03T08:49:05Z", "page": "/cart", "device": "desktop", "duration_sec": 83, "scroll_depth": 0.38}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:49:40Z", "page": "/settings", "device": "mobile", "duration_sec": 264, "scroll_depth": 0.44}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T08:50:43Z", "page": "/promotions", "device": "desktop", "duration_sec": 46, "scroll_depth": 0.66}
+{"event_type": "page_view", "user_id": "user_027", "session_id": "sess_001039", "timestamp": "2026-04-03T08:53:24Z", "page": "/checkout", "device": "tablet", "duration_sec": 153, "scroll_depth": 0.6}
+{"event_type": "error", "user_id": "user_027", "session_id": "sess_001039", "timestamp": "2026-04-03T08:53:24Z", "page": "/checkout", "device": "tablet", "error_code": 404, "error_msg": "Rate limit exceeded"}
+{"event_type": "page_view", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T08:55:18Z", "page": "/products", "device": "desktop", "duration_sec": 97, "scroll_depth": 0.85}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T08:55:40Z", "page": "/settings", "device": "desktop", "duration_sec": 41, "scroll_depth": 0.45}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T08:55:53Z", "page": "/settings", "device": "mobile", "duration_sec": 288, "scroll_depth": 0.24}
+{"event_type": "page_view", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T08:56:21Z", "page": "/settings", "device": "desktop", "duration_sec": 18, "scroll_depth": 0.36}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:00:19Z", "page": "/help", "device": "desktop", "duration_sec": 27, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001054", "timestamp": "2026-04-03T09:00:30Z", "page": "/settings", "device": "desktop", "duration_sec": 73, "scroll_depth": 0.88}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:02:52Z", "page": "/products", "device": "desktop", "duration_sec": 255, "scroll_depth": 0.12}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:04:34Z", "page": "/checkout", "device": "desktop", "duration_sec": 202, "scroll_depth": 0.27}
+{"event_type": "login", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:05:28Z", "device": "desktop", "browser": "Chrome", "country": "CA", "status": "success"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T09:07:14Z", "page": "/settings", "device": "desktop", "duration_sec": 109, "scroll_depth": 0.27}
+{"event_type": "logout", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T09:08:13Z", "device": "desktop", "reason": "inactivity"}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T09:08:21Z", "page": "/products", "device": "desktop", "duration_sec": 127, "scroll_depth": 0.59}
+{"event_type": "logout", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:09:45Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:12:12Z", "page": "/checkout", "device": "desktop", "duration_sec": 151, "scroll_depth": 0.35}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:12:21Z", "page": "/help", "device": "desktop", "duration_sec": 252, "scroll_depth": 0.76}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001004", "timestamp": "2026-04-03T09:12:33Z", "page": "/products", "device": "mobile", "duration_sec": 259, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:13:34Z", "page": "/dashboard", "device": "desktop", "duration_sec": 184, "scroll_depth": 0.59}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:13:46Z", "page": "/products", "device": "desktop", "duration_sec": 23, "scroll_depth": 0.51}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:17:09Z", "page": "/settings", "device": "desktop", "duration_sec": 85, "scroll_depth": 0.35}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:21:29Z", "page": "/promotions", "device": "desktop", "duration_sec": 28, "scroll_depth": 0.19}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:21:36Z", "page": "/cart", "device": "desktop", "duration_sec": 298, "scroll_depth": 0.88}
+{"event_type": "page_view", "user_id": "user_036", "session_id": "sess_001056", "timestamp": "2026-04-03T09:23:37Z", "page": "/products", "device": "desktop", "duration_sec": 59, "scroll_depth": 0.85}
+{"event_type": "logout", "user_id": "user_021", "session_id": "sess_001066", "timestamp": "2026-04-03T09:24:07Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001054", "timestamp": "2026-04-03T09:26:50Z", "page": "/search", "device": "desktop", "duration_sec": 79, "scroll_depth": 0.13}
+{"event_type": "login", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:27:43Z", "device": "desktop", "browser": "Firefox", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:29:03Z", "page": "/help", "device": "desktop", "duration_sec": 193, "scroll_depth": 0.57}
+{"event_type": "logout", "user_id": "user_009", "session_id": "sess_001054", "timestamp": "2026-04-03T09:30:58Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:36:48Z", "page": "/profile", "device": "desktop", "duration_sec": 164, "scroll_depth": 0.67}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:37:01Z", "page": "/profile", "device": "desktop", "duration_sec": 295, "scroll_depth": 0.81}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001053", "timestamp": "2026-04-03T09:38:16Z", "page": "/search", "device": "desktop", "duration_sec": 81, "scroll_depth": 0.18}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T09:39:02Z", "page": "/orders", "device": "desktop", "duration_sec": 192, "scroll_depth": 0.43}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:40:57Z", "page": "/promotions", "device": "desktop", "duration_sec": 160, "scroll_depth": 0.18}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001034", "timestamp": "2026-04-03T09:48:47Z", "page": "/settings", "device": "desktop", "duration_sec": 120, "scroll_depth": 0.39}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001018", "timestamp": "2026-04-03T09:49:20Z", "page": "/help", "device": "desktop", "duration_sec": 78, "scroll_depth": 0.79}
+{"event_type": "login", "user_id": "user_009", "session_id": "sess_001054", "timestamp": "2026-04-03T09:52:18Z", "device": "desktop", "browser": "Safari", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:55:13Z", "page": "/checkout", "device": "desktop", "duration_sec": 163, "scroll_depth": 0.49}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T09:58:24Z", "page": "/checkout", "device": "desktop", "duration_sec": 150, "scroll_depth": 0.29}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T10:00:31Z", "page": "/products", "device": "mobile", "duration_sec": 116, "scroll_depth": 0.41}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001054", "timestamp": "2026-04-03T10:06:35Z", "page": "/profile", "device": "desktop", "duration_sec": 35, "scroll_depth": 0.15}
+{"event_type": "logout", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T10:10:38Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T10:12:09Z", "page": "/settings", "device": "tablet", "duration_sec": 32, "scroll_depth": 0.31}
+{"event_type": "logout", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T10:13:33Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T10:17:49Z", "page": "/cart", "device": "mobile", "duration_sec": 205, "scroll_depth": 0.16}
+{"event_type": "login", "user_id": "user_033", "session_id": "sess_001009", "timestamp": "2026-04-03T10:25:09Z", "device": "mobile", "browser": "Safari", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T10:30:47Z", "page": "/cart", "device": "desktop", "duration_sec": 40, "scroll_depth": 0.45}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001009", "timestamp": "2026-04-03T10:31:25Z", "page": "/settings", "device": "mobile", "duration_sec": 297, "scroll_depth": 0.28}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001009", "timestamp": "2026-04-03T10:35:25Z", "page": "/settings", "device": "mobile", "duration_sec": 139, "scroll_depth": 0.18}
+{"event_type": "login", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T10:39:24Z", "device": "tablet", "browser": "Chrome", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001054", "timestamp": "2026-04-03T10:39:28Z", "page": "/profile", "device": "desktop", "duration_sec": 132, "scroll_depth": 0.43}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001054", "timestamp": "2026-04-03T10:45:24Z", "page": "/search", "device": "desktop", "duration_sec": 221, "scroll_depth": 0.76}
+{"event_type": "login", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T10:45:28Z", "device": "mobile", "browser": "Chrome", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T10:47:23Z", "page": "/settings", "device": "tablet", "duration_sec": 225, "scroll_depth": 0.35}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T10:49:00Z", "page": "/help", "device": "mobile", "duration_sec": 63, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001009", "timestamp": "2026-04-03T10:49:44Z", "page": "/help", "device": "mobile", "duration_sec": 71, "scroll_depth": 0.79}
+{"event_type": "login", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T10:50:04Z", "device": "mobile", "browser": "Safari", "country": "DE", "status": "success"}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001079", "timestamp": "2026-04-03T10:55:58Z", "page": "/cart", "device": "desktop", "duration_sec": 215, "scroll_depth": 0.45}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T10:57:35Z", "page": "/orders", "device": "tablet", "duration_sec": 26, "scroll_depth": 0.62}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T10:59:21Z", "page": "/help", "device": "tablet", "duration_sec": 244, "scroll_depth": 0.22}
+{"event_type": "logout", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T11:02:28Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T11:06:34Z", "page": "/profile", "device": "mobile", "duration_sec": 185, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T11:09:16Z", "page": "/orders", "device": "tablet", "duration_sec": 64, "scroll_depth": 0.38}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:09:17Z", "page": "/orders", "device": "mobile", "duration_sec": 20, "scroll_depth": 0.41}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T11:16:10Z", "page": "/dashboard", "device": "tablet", "duration_sec": 244, "scroll_depth": 0.49}
+{"event_type": "logout", "user_id": "user_031", "session_id": "sess_001051", "timestamp": "2026-04-03T11:20:36Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "login", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T11:20:52Z", "device": "mobile", "browser": "Safari", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T11:23:29Z", "page": "/profile", "device": "mobile", "duration_sec": 21, "scroll_depth": 0.4}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T11:26:29Z", "page": "/help", "device": "mobile", "duration_sec": 44, "scroll_depth": 0.2}
+{"event_type": "login", "user_id": "user_031", "session_id": "sess_001051", "timestamp": "2026-04-03T11:27:56Z", "device": "tablet", "browser": "Edge", "country": "CA", "status": "success"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001051", "timestamp": "2026-04-03T11:29:44Z", "page": "/help", "device": "tablet", "duration_sec": 19, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:29:50Z", "page": "/settings", "device": "mobile", "duration_sec": 216, "scroll_depth": 0.94}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T11:30:22Z", "page": "/cart", "device": "mobile", "duration_sec": 164, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_037", "session_id": "sess_001019", "timestamp": "2026-04-03T11:30:57Z", "page": "/cart", "device": "mobile", "duration_sec": 30, "scroll_depth": 0.2}
+{"event_type": "error", "user_id": "user_037", "session_id": "sess_001019", "timestamp": "2026-04-03T11:30:57Z", "page": "/cart", "device": "mobile", "error_code": 500, "error_msg": "Internal server error"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001051", "timestamp": "2026-04-03T11:32:04Z", "page": "/cart", "device": "tablet", "duration_sec": 185, "scroll_depth": 0.48}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T11:33:18Z", "page": "/dashboard", "device": "mobile", "duration_sec": 195, "scroll_depth": 0.8}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T11:33:20Z", "page": "/profile", "device": "tablet", "duration_sec": 228, "scroll_depth": 0.9}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:36:38Z", "page": "/help", "device": "mobile", "duration_sec": 204, "scroll_depth": 0.27}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:36:43Z", "page": "/dashboard", "device": "mobile", "duration_sec": 174, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:36:46Z", "page": "/dashboard", "device": "mobile", "duration_sec": 166, "scroll_depth": 0.6}
+{"event_type": "logout", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T11:36:55Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "logout", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T11:42:13Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:45:54Z", "page": "/products", "device": "mobile", "duration_sec": 166, "scroll_depth": 0.74}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:46:36Z", "page": "/orders", "device": "mobile", "duration_sec": 19, "scroll_depth": 0.85}
+{"event_type": "logout", "user_id": "user_033", "session_id": "sess_001009", "timestamp": "2026-04-03T11:47:33Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_039", "session_id": "sess_001055", "timestamp": "2026-04-03T11:48:09Z", "page": "/orders", "device": "tablet", "duration_sec": 289, "scroll_depth": 0.87}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T11:49:28Z", "page": "/checkout", "device": "mobile", "duration_sec": 131, "scroll_depth": 0.76}
+{"event_type": "error", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T11:49:28Z", "page": "/checkout", "device": "mobile", "error_code": 500, "error_msg": "Payment gateway timeout"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001051", "timestamp": "2026-04-03T11:50:41Z", "page": "/cart", "device": "tablet", "duration_sec": 74, "scroll_depth": 0.1}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001001", "timestamp": "2026-04-03T11:52:24Z", "page": "/checkout", "device": "mobile", "duration_sec": 11, "scroll_depth": 0.21}
+{"event_type": "login", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T11:52:49Z", "device": "mobile", "browser": "Firefox", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T11:53:12Z", "page": "/cart", "device": "mobile", "duration_sec": 291, "scroll_depth": 0.65}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T11:54:48Z", "page": "/checkout", "device": "mobile", "duration_sec": 283, "scroll_depth": 0.92}
+{"event_type": "error", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T11:54:48Z", "page": "/checkout", "device": "mobile", "error_code": 404, "error_msg": "Item out of stock"}
+{"event_type": "login", "user_id": "user_037", "session_id": "sess_001019", "timestamp": "2026-04-03T11:57:21Z", "device": "mobile", "browser": "Safari", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T11:58:30Z", "page": "/orders", "device": "mobile", "duration_sec": 23, "scroll_depth": 0.68}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T11:58:58Z", "page": "/search", "device": "mobile", "duration_sec": 88, "scroll_depth": 0.19}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001017", "timestamp": "2026-04-03T12:05:31Z", "page": "/profile", "device": "mobile", "duration_sec": 126, "scroll_depth": 0.43}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T12:14:14Z", "page": "/cart", "device": "mobile", "duration_sec": 112, "scroll_depth": 0.53}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T12:25:52Z", "page": "/orders", "device": "mobile", "duration_sec": 11, "scroll_depth": 0.52}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T12:28:28Z", "page": "/search", "device": "mobile", "duration_sec": 290, "scroll_depth": 0.13}
+{"event_type": "login", "user_id": "user_013", "session_id": "sess_001075", "timestamp": "2026-04-03T12:38:27Z", "device": "mobile", "browser": "Edge", "country": "DE", "status": "failed"}
+{"event_type": "page_view", "user_id": "user_037", "session_id": "sess_001019", "timestamp": "2026-04-03T12:39:22Z", "page": "/cart", "device": "mobile", "duration_sec": 164, "scroll_depth": 0.4}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T12:46:52Z", "page": "/help", "device": "mobile", "duration_sec": 241, "scroll_depth": 0.41}
+{"event_type": "logout", "user_id": "user_037", "session_id": "sess_001019", "timestamp": "2026-04-03T12:51:34Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001078", "timestamp": "2026-04-03T12:54:12Z", "page": "/products", "device": "mobile", "duration_sec": 224, "scroll_depth": 0.79}
+{"event_type": "logout", "user_id": "user_012", "session_id": "sess_001041", "timestamp": "2026-04-03T12:56:38Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "login", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:00:10Z", "device": "desktop", "browser": "Chrome", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:01:16Z", "page": "/profile", "device": "desktop", "duration_sec": 147, "scroll_depth": 0.69}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T13:01:56Z", "page": "/cart", "device": "tablet", "duration_sec": 281, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T13:02:34Z", "page": "/profile", "device": "tablet", "duration_sec": 176, "scroll_depth": 0.45}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001031", "timestamp": "2026-04-03T13:03:56Z", "page": "/settings", "device": "mobile", "duration_sec": 228, "scroll_depth": 0.23}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:05:08Z", "page": "/search", "device": "desktop", "duration_sec": 74, "scroll_depth": 0.11}
+{"event_type": "login", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:05:38Z", "device": "tablet", "browser": "Edge", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:06:02Z", "page": "/profile", "device": "mobile", "duration_sec": 240, "scroll_depth": 0.42}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:09:15Z", "page": "/orders", "device": "desktop", "duration_sec": 82, "scroll_depth": 0.77}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:10:43Z", "page": "/search", "device": "tablet", "duration_sec": 150, "scroll_depth": 0.65}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:11:09Z", "page": "/checkout", "device": "tablet", "duration_sec": 33, "scroll_depth": 0.69}
+{"event_type": "error", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:11:09Z", "page": "/checkout", "device": "tablet", "error_code": 400, "error_msg": "Rate limit exceeded"}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001031", "timestamp": "2026-04-03T13:11:24Z", "page": "/promotions", "device": "mobile", "duration_sec": 196, "scroll_depth": 0.22}
+{"event_type": "login", "user_id": "user_015", "session_id": "sess_001031", "timestamp": "2026-04-03T13:12:24Z", "device": "mobile", "browser": "Safari", "country": "DE", "status": "success"}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T13:13:05Z", "page": "/cart", "device": "tablet", "duration_sec": 266, "scroll_depth": 0.6}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:13:42Z", "page": "/promotions", "device": "desktop", "duration_sec": 244, "scroll_depth": 0.34}
+{"event_type": "login", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:16:39Z", "device": "desktop", "browser": "Firefox", "country": "US", "status": "success"}
+{"event_type": "logout", "user_id": "user_015", "session_id": "sess_001031", "timestamp": "2026-04-03T13:17:08Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001031", "timestamp": "2026-04-03T13:17:12Z", "page": "/checkout", "device": "mobile", "duration_sec": 176, "scroll_depth": 0.21}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:19:39Z", "page": "/search", "device": "desktop", "duration_sec": 189, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:20:55Z", "page": "/search", "device": "desktop", "duration_sec": 37, "scroll_depth": 0.67}
+{"event_type": "login", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:21:42Z", "device": "mobile", "browser": "Safari", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:21:58Z", "page": "/promotions", "device": "tablet", "duration_sec": 49, "scroll_depth": 0.14}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:24:49Z", "page": "/checkout", "device": "mobile", "duration_sec": 286, "scroll_depth": 0.93}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:25:00Z", "page": "/settings", "device": "mobile", "duration_sec": 22, "scroll_depth": 0.98}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:25:15Z", "page": "/promotions", "device": "desktop", "duration_sec": 63, "scroll_depth": 0.23}
+{"event_type": "logout", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:25:53Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:26:48Z", "page": "/orders", "device": "mobile", "duration_sec": 225, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:27:53Z", "page": "/cart", "device": "desktop", "duration_sec": 280, "scroll_depth": 0.27}
+{"event_type": "logout", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T13:27:56Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T13:29:21Z", "page": "/promotions", "device": "tablet", "duration_sec": 125, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:29:47Z", "page": "/promotions", "device": "tablet", "duration_sec": 189, "scroll_depth": 0.94}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:30:27Z", "page": "/settings", "device": "desktop", "duration_sec": 16, "scroll_depth": 0.2}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:31:30Z", "page": "/cart", "device": "desktop", "duration_sec": 15, "scroll_depth": 0.87}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:33:08Z", "page": "/promotions", "device": "mobile", "duration_sec": 159, "scroll_depth": 0.11}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:36:53Z", "page": "/checkout", "device": "desktop", "duration_sec": 205, "scroll_depth": 0.15}
+{"event_type": "error", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:36:53Z", "page": "/checkout", "device": "desktop", "error_code": 503, "error_msg": "Internal server error"}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:39:40Z", "page": "/help", "device": "tablet", "duration_sec": 290, "scroll_depth": 0.84}
+{"event_type": "login", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T13:41:13Z", "device": "tablet", "browser": "Safari", "country": "DE", "status": "success"}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T13:44:12Z", "page": "/products", "device": "desktop", "duration_sec": 18, "scroll_depth": 0.29}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T13:44:22Z", "page": "/promotions", "device": "tablet", "duration_sec": 212, "scroll_depth": 0.8}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:46:31Z", "page": "/cart", "device": "desktop", "duration_sec": 15, "scroll_depth": 0.15}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:46:51Z", "page": "/profile", "device": "mobile", "duration_sec": 300, "scroll_depth": 0.44}
+{"event_type": "logout", "user_id": "user_014", "session_id": "sess_001015", "timestamp": "2026-04-03T13:49:19Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:51:52Z", "page": "/dashboard", "device": "desktop", "duration_sec": 163, "scroll_depth": 0.52}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:52:18Z", "page": "/search", "device": "desktop", "duration_sec": 87, "scroll_depth": 0.33}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:54:20Z", "page": "/checkout", "device": "mobile", "duration_sec": 16, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:56:01Z", "page": "/help", "device": "desktop", "duration_sec": 269, "scroll_depth": 0.88}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:57:20Z", "page": "/settings", "device": "mobile", "duration_sec": 286, "scroll_depth": 0.99}
+{"event_type": "logout", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T13:58:49Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T13:59:36Z", "page": "/help", "device": "desktop", "duration_sec": 35, "scroll_depth": 0.57}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:00:03Z", "page": "/profile", "device": "mobile", "duration_sec": 251, "scroll_depth": 0.35}
+{"event_type": "login", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:00:52Z", "device": "mobile", "browser": "Edge", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:02:10Z", "page": "/help", "device": "mobile", "duration_sec": 278, "scroll_depth": 0.61}
+{"event_type": "page_view", "user_id": "user_024", "session_id": "sess_001040", "timestamp": "2026-04-03T14:03:18Z", "page": "/search", "device": "tablet", "duration_sec": 154, "scroll_depth": 0.58}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T14:07:03Z", "page": "/profile", "device": "tablet", "duration_sec": 68, "scroll_depth": 0.5}
+{"event_type": "logout", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:07:29Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "logout", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T14:09:03Z", "device": "desktop", "reason": "inactivity"}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T14:11:31Z", "page": "/orders", "device": "mobile", "duration_sec": 300, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:13:14Z", "page": "/promotions", "device": "desktop", "duration_sec": 108, "scroll_depth": 0.51}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:13:19Z", "page": "/checkout", "device": "desktop", "duration_sec": 222, "scroll_depth": 0.9}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:13:29Z", "page": "/orders", "device": "mobile", "duration_sec": 173, "scroll_depth": 0.11}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:14:37Z", "page": "/help", "device": "desktop", "duration_sec": 26, "scroll_depth": 0.52}
+{"event_type": "login", "user_id": "user_024", "session_id": "sess_001040", "timestamp": "2026-04-03T14:16:40Z", "device": "tablet", "browser": "Edge", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:17:37Z", "page": "/settings", "device": "desktop", "duration_sec": 210, "scroll_depth": 0.67}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:18:04Z", "page": "/search", "device": "mobile", "duration_sec": 60, "scroll_depth": 0.25}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T14:19:00Z", "page": "/profile", "device": "desktop", "duration_sec": 5, "scroll_depth": 0.57}
+{"event_type": "login", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:20:45Z", "device": "desktop", "browser": "Edge", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_024", "session_id": "sess_001040", "timestamp": "2026-04-03T14:22:10Z", "page": "/settings", "device": "tablet", "duration_sec": 32, "scroll_depth": 0.35}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T14:22:19Z", "page": "/promotions", "device": "tablet", "duration_sec": 150, "scroll_depth": 0.7}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:22:53Z", "page": "/profile", "device": "mobile", "duration_sec": 113, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:22:57Z", "page": "/profile", "device": "desktop", "duration_sec": 47, "scroll_depth": 0.37}
+{"event_type": "logout", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:23:02Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T14:23:56Z", "page": "/cart", "device": "mobile", "duration_sec": 132, "scroll_depth": 0.31}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T14:25:31Z", "page": "/dashboard", "device": "desktop", "duration_sec": 267, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:25:44Z", "page": "/profile", "device": "mobile", "duration_sec": 67, "scroll_depth": 0.85}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:26:43Z", "page": "/dashboard", "device": "mobile", "duration_sec": 282, "scroll_depth": 0.94}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:27:28Z", "page": "/promotions", "device": "desktop", "duration_sec": 244, "scroll_depth": 0.49}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T14:27:41Z", "page": "/help", "device": "desktop", "duration_sec": 23, "scroll_depth": 0.28}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:28:39Z", "page": "/help", "device": "mobile", "duration_sec": 193, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:31:09Z", "page": "/products", "device": "mobile", "duration_sec": 109, "scroll_depth": 0.57}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T14:32:07Z", "page": "/profile", "device": "tablet", "duration_sec": 35, "scroll_depth": 0.86}
+{"event_type": "logout", "user_id": "user_024", "session_id": "sess_001040", "timestamp": "2026-04-03T14:32:12Z", "device": "tablet", "reason": "session_timeout"}
+{"event_type": "login", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:32:33Z", "device": "mobile", "browser": "Firefox", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T14:33:37Z", "page": "/products", "device": "tablet", "duration_sec": 103, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T14:33:40Z", "page": "/settings", "device": "desktop", "duration_sec": 278, "scroll_depth": 0.38}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:35:05Z", "page": "/orders", "device": "desktop", "duration_sec": 73, "scroll_depth": 0.78}
+{"event_type": "logout", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:36:08Z", "device": "mobile", "reason": "inactivity"}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001007", "timestamp": "2026-04-03T14:36:58Z", "page": "/products", "device": "mobile", "duration_sec": 116, "scroll_depth": 0.76}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:40:16Z", "page": "/orders", "device": "mobile", "duration_sec": 236, "scroll_depth": 0.35}
+{"event_type": "login", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T14:44:34Z", "device": "desktop", "browser": "Firefox", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T14:45:24Z", "page": "/promotions", "device": "tablet", "duration_sec": 271, "scroll_depth": 0.76}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T14:47:37Z", "page": "/search", "device": "desktop", "duration_sec": 288, "scroll_depth": 1.0}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T14:50:17Z", "page": "/help", "device": "desktop", "duration_sec": 121, "scroll_depth": 0.19}
+{"event_type": "page_view", "user_id": "user_024", "session_id": "sess_001040", "timestamp": "2026-04-03T14:54:16Z", "page": "/orders", "device": "tablet", "duration_sec": 88, "scroll_depth": 0.62}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001049", "timestamp": "2026-04-03T14:55:04Z", "page": "/orders", "device": "desktop", "duration_sec": 213, "scroll_depth": 0.91}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:55:51Z", "page": "/products", "device": "mobile", "duration_sec": 123, "scroll_depth": 0.85}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:56:27Z", "page": "/help", "device": "mobile", "duration_sec": 112, "scroll_depth": 0.65}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T14:57:53Z", "page": "/products", "device": "mobile", "duration_sec": 232, "scroll_depth": 0.71}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T14:57:56Z", "page": "/products", "device": "mobile", "duration_sec": 239, "scroll_depth": 0.18}
+{"event_type": "logout", "user_id": "user_007", "session_id": "sess_001059", "timestamp": "2026-04-03T14:59:43Z", "device": "desktop", "reason": "inactivity"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:00:49Z", "page": "/settings", "device": "desktop", "duration_sec": 225, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T15:00:57Z", "page": "/dashboard", "device": "mobile", "duration_sec": 9, "scroll_depth": 0.71}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:03:23Z", "page": "/settings", "device": "mobile", "duration_sec": 118, "scroll_depth": 0.65}
+{"event_type": "login", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:06:02Z", "device": "mobile", "browser": "Safari", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001063", "timestamp": "2026-04-03T15:06:09Z", "page": "/orders", "device": "tablet", "duration_sec": 222, "scroll_depth": 0.85}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:06:46Z", "page": "/checkout", "device": "mobile", "duration_sec": 123, "scroll_depth": 0.58}
+{"event_type": "logout", "user_id": "user_020", "session_id": "sess_001036", "timestamp": "2026-04-03T15:07:58Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:08:18Z", "page": "/products", "device": "desktop", "duration_sec": 61, "scroll_depth": 0.67}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001033", "timestamp": "2026-04-03T15:08:22Z", "page": "/search", "device": "tablet", "duration_sec": 156, "scroll_depth": 0.32}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001036", "timestamp": "2026-04-03T15:09:23Z", "page": "/orders", "device": "mobile", "duration_sec": 234, "scroll_depth": 0.59}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001036", "timestamp": "2026-04-03T15:10:15Z", "page": "/cart", "device": "mobile", "duration_sec": 64, "scroll_depth": 0.14}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:14:16Z", "page": "/search", "device": "desktop", "duration_sec": 45, "scroll_depth": 0.48}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001033", "timestamp": "2026-04-03T15:15:05Z", "page": "/settings", "device": "tablet", "duration_sec": 290, "scroll_depth": 0.78}
+{"event_type": "page_view", "user_id": "user_021", "session_id": "sess_001067", "timestamp": "2026-04-03T15:15:48Z", "page": "/profile", "device": "desktop", "duration_sec": 289, "scroll_depth": 0.69}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001036", "timestamp": "2026-04-03T15:16:23Z", "page": "/cart", "device": "mobile", "duration_sec": 99, "scroll_depth": 0.28}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:18:30Z", "page": "/cart", "device": "desktop", "duration_sec": 278, "scroll_depth": 0.11}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:18:41Z", "page": "/checkout", "device": "desktop", "duration_sec": 277, "scroll_depth": 0.83}
+{"event_type": "login", "user_id": "user_020", "session_id": "sess_001036", "timestamp": "2026-04-03T15:18:49Z", "device": "mobile", "browser": "Firefox", "country": "US", "status": "success"}
+{"event_type": "page_view", "user_id": "user_033", "session_id": "sess_001077", "timestamp": "2026-04-03T15:20:17Z", "page": "/orders", "device": "desktop", "duration_sec": 200, "scroll_depth": 0.12}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:25:15Z", "page": "/search", "device": "desktop", "duration_sec": 88, "scroll_depth": 0.74}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T15:26:28Z", "page": "/settings", "device": "mobile", "duration_sec": 15, "scroll_depth": 0.36}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T15:26:37Z", "page": "/help", "device": "mobile", "duration_sec": 180, "scroll_depth": 0.69}
+{"event_type": "login", "user_id": "user_021", "session_id": "sess_001067", "timestamp": "2026-04-03T15:26:40Z", "device": "desktop", "browser": "Edge", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001036", "timestamp": "2026-04-03T15:29:10Z", "page": "/orders", "device": "mobile", "duration_sec": 87, "scroll_depth": 0.74}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001033", "timestamp": "2026-04-03T15:30:42Z", "page": "/products", "device": "tablet", "duration_sec": 161, "scroll_depth": 0.25}
+{"event_type": "login", "user_id": "user_031", "session_id": "sess_001033", "timestamp": "2026-04-03T15:30:51Z", "device": "tablet", "browser": "Chrome", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:34:14Z", "page": "/orders", "device": "desktop", "duration_sec": 50, "scroll_depth": 0.5}
+{"event_type": "page_view", "user_id": "user_021", "session_id": "sess_001067", "timestamp": "2026-04-03T15:36:26Z", "page": "/cart", "device": "desktop", "duration_sec": 233, "scroll_depth": 0.18}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:36:40Z", "page": "/help", "device": "mobile", "duration_sec": 96, "scroll_depth": 0.6}
+{"event_type": "page_view", "user_id": "user_004", "session_id": "sess_001035", "timestamp": "2026-04-03T15:37:42Z", "page": "/orders", "device": "mobile", "duration_sec": 276, "scroll_depth": 0.86}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:46:04Z", "page": "/profile", "device": "mobile", "duration_sec": 160, "scroll_depth": 0.17}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T15:48:25Z", "page": "/search", "device": "mobile", "duration_sec": 280, "scroll_depth": 0.17}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T15:50:00Z", "page": "/promotions", "device": "desktop", "duration_sec": 285, "scroll_depth": 0.44}
+{"event_type": "logout", "user_id": "user_021", "session_id": "sess_001067", "timestamp": "2026-04-03T15:50:09Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:50:45Z", "page": "/search", "device": "mobile", "duration_sec": 34, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:51:40Z", "page": "/products", "device": "mobile", "duration_sec": 36, "scroll_depth": 0.42}
+{"event_type": "page_view", "user_id": "user_011", "session_id": "sess_001068", "timestamp": "2026-04-03T15:52:38Z", "page": "/orders", "device": "mobile", "duration_sec": 188, "scroll_depth": 0.45}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T15:59:58Z", "page": "/products", "device": "mobile", "duration_sec": 111, "scroll_depth": 0.69}
+{"event_type": "login", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:01:22Z", "device": "desktop", "browser": "Safari", "country": "US", "status": "success"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:07:35Z", "page": "/promotions", "device": "desktop", "duration_sec": 119, "scroll_depth": 0.54}
+{"event_type": "page_view", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:08:06Z", "page": "/checkout", "device": "desktop", "duration_sec": 197, "scroll_depth": 0.8}
+{"event_type": "error", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:08:06Z", "page": "/checkout", "device": "desktop", "error_code": 500, "error_msg": "Payment gateway timeout"}
+{"event_type": "login", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:08:20Z", "device": "desktop", "browser": "Chrome", "country": "DE", "status": "success"}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T16:08:41Z", "page": "/cart", "device": "desktop", "duration_sec": 217, "scroll_depth": 0.87}
+{"event_type": "logout", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:09:40Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "logout", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:09:41Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "logout", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T16:09:46Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:10:40Z", "page": "/dashboard", "device": "desktop", "duration_sec": 65, "scroll_depth": 0.88}
+{"event_type": "page_view", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:11:59Z", "page": "/dashboard", "device": "desktop", "duration_sec": 50, "scroll_depth": 0.74}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:12:00Z", "page": "/checkout", "device": "mobile", "duration_sec": 65, "scroll_depth": 0.12}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001000", "timestamp": "2026-04-03T16:17:44Z", "page": "/promotions", "device": "desktop", "duration_sec": 256, "scroll_depth": 0.27}
+{"event_type": "login", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:18:30Z", "device": "mobile", "browser": "Edge", "country": "CA", "status": "success"}
+{"event_type": "page_view", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:21:04Z", "page": "/dashboard", "device": "desktop", "duration_sec": 66, "scroll_depth": 0.35}
+{"event_type": "logout", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:22:35Z", "device": "mobile", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T16:23:57Z", "page": "/profile", "device": "tablet", "duration_sec": 286, "scroll_depth": 0.97}
+{"event_type": "logout", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T16:24:27Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T16:25:04Z", "page": "/cart", "device": "tablet", "duration_sec": 60, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:26:44Z", "page": "/promotions", "device": "desktop", "duration_sec": 248, "scroll_depth": 0.72}
+{"event_type": "login", "user_id": "user_011", "session_id": "sess_001052", "timestamp": "2026-04-03T16:26:50Z", "device": "mobile", "browser": "Safari", "country": "CA", "status": "failed"}
+{"event_type": "login", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T16:29:20Z", "device": "tablet", "browser": "Edge", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:30:46Z", "page": "/help", "device": "mobile", "duration_sec": 152, "scroll_depth": 0.48}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T16:31:41Z", "page": "/search", "device": "tablet", "duration_sec": 36, "scroll_depth": 0.18}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:31:51Z", "page": "/settings", "device": "mobile", "duration_sec": 97, "scroll_depth": 0.9}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:33:13Z", "page": "/orders", "device": "mobile", "duration_sec": 112, "scroll_depth": 0.65}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:33:36Z", "page": "/orders", "device": "mobile", "duration_sec": 186, "scroll_depth": 0.93}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T16:36:31Z", "page": "/promotions", "device": "desktop", "duration_sec": 126, "scroll_depth": 0.74}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T16:39:32Z", "page": "/promotions", "device": "tablet", "duration_sec": 211, "scroll_depth": 0.86}
+{"event_type": "page_view", "user_id": "user_026", "session_id": "sess_001029", "timestamp": "2026-04-03T16:44:23Z", "page": "/search", "device": "desktop", "duration_sec": 288, "scroll_depth": 0.25}
+{"event_type": "logout", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T16:44:42Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:45:03Z", "page": "/help", "device": "desktop", "duration_sec": 229, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:46:18Z", "page": "/orders", "device": "desktop", "duration_sec": 231, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T16:46:56Z", "page": "/dashboard", "device": "desktop", "duration_sec": 254, "scroll_depth": 0.69}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001006", "timestamp": "2026-04-03T16:47:06Z", "page": "/help", "device": "mobile", "duration_sec": 300, "scroll_depth": 0.42}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T16:48:09Z", "page": "/cart", "device": "tablet", "duration_sec": 81, "scroll_depth": 0.51}
+{"event_type": "logout", "user_id": "user_016", "session_id": "sess_001076", "timestamp": "2026-04-03T16:48:56Z", "device": "mobile", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:49:02Z", "page": "/orders", "device": "desktop", "duration_sec": 290, "scroll_depth": 0.34}
+{"event_type": "login", "user_id": "user_016", "session_id": "sess_001076", "timestamp": "2026-04-03T16:50:09Z", "device": "mobile", "browser": "Safari", "country": "CA", "status": "success"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:50:39Z", "page": "/products", "device": "desktop", "duration_sec": 57, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001016", "timestamp": "2026-04-03T16:51:39Z", "page": "/products", "device": "mobile", "duration_sec": 217, "scroll_depth": 0.47}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:52:55Z", "page": "/cart", "device": "desktop", "duration_sec": 262, "scroll_depth": 0.13}
+{"event_type": "error", "user_id": "user_032", "session_id": "sess_001061", "timestamp": "2026-04-03T16:52:55Z", "page": "/cart", "device": "desktop", "error_code": 500, "error_msg": "Payment gateway timeout"}
+{"event_type": "login", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T16:53:59Z", "device": "desktop", "browser": "Safari", "country": "US", "status": "success"}
+{"event_type": "page_view", "user_id": "user_016", "session_id": "sess_001076", "timestamp": "2026-04-03T16:54:32Z", "page": "/profile", "device": "mobile", "duration_sec": 255, "scroll_depth": 0.29}
+{"event_type": "logout", "user_id": "user_031", "session_id": "sess_001033", "timestamp": "2026-04-03T16:54:36Z", "device": "tablet", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T16:55:42Z", "page": "/cart", "device": "desktop", "duration_sec": 69, "scroll_depth": 0.22}
+{"event_type": "login", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:00:04Z", "device": "desktop", "browser": "Chrome", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:01:18Z", "page": "/orders", "device": "desktop", "duration_sec": 202, "scroll_depth": 0.31}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:01:35Z", "page": "/products", "device": "tablet", "duration_sec": 63, "scroll_depth": 0.23}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:02:33Z", "page": "/orders", "device": "desktop", "duration_sec": 83, "scroll_depth": 0.21}
+{"event_type": "login", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:02:38Z", "device": "desktop", "browser": "Safari", "country": "US", "status": "success"}
+{"event_type": "login", "user_id": "user_021", "session_id": "sess_001005", "timestamp": "2026-04-03T17:02:53Z", "device": "mobile", "browser": "Chrome", "country": "AU", "status": "failed"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:06:47Z", "page": "/settings", "device": "desktop", "duration_sec": 31, "scroll_depth": 0.93}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T17:07:55Z", "page": "/dashboard", "device": "tablet", "duration_sec": 149, "scroll_depth": 0.88}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:08:45Z", "page": "/settings", "device": "desktop", "duration_sec": 267, "scroll_depth": 0.88}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T17:09:08Z", "page": "/settings", "device": "mobile", "duration_sec": 158, "scroll_depth": 0.86}
+{"event_type": "logout", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:11:52Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:11:53Z", "page": "/checkout", "device": "tablet", "duration_sec": 139, "scroll_depth": 0.92}
+{"event_type": "error", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:11:53Z", "page": "/checkout", "device": "tablet", "error_code": 503, "error_msg": "Session expired"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:12:07Z", "page": "/dashboard", "device": "desktop", "duration_sec": 276, "scroll_depth": 0.98}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T17:12:13Z", "page": "/promotions", "device": "tablet", "duration_sec": 167, "scroll_depth": 0.37}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:12:18Z", "page": "/dashboard", "device": "tablet", "duration_sec": 94, "scroll_depth": 0.3}
+{"event_type": "logout", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:14:49Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "login", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:15:30Z", "device": "tablet", "browser": "Safari", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:17:03Z", "page": "/settings", "device": "desktop", "duration_sec": 104, "scroll_depth": 0.2}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T17:17:07Z", "page": "/search", "device": "mobile", "duration_sec": 270, "scroll_depth": 0.52}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T17:18:29Z", "page": "/help", "device": "mobile", "duration_sec": 228, "scroll_depth": 0.17}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:21:54Z", "page": "/profile", "device": "tablet", "duration_sec": 288, "scroll_depth": 0.32}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:21:59Z", "page": "/search", "device": "tablet", "duration_sec": 112, "scroll_depth": 0.37}
+{"event_type": "logout", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:23:51Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T17:24:22Z", "page": "/help", "device": "desktop", "duration_sec": 120, "scroll_depth": 0.27}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:25:11Z", "page": "/search", "device": "tablet", "duration_sec": 8, "scroll_depth": 0.43}
+{"event_type": "login", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:25:37Z", "device": "desktop", "browser": "Chrome", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:27:16Z", "page": "/profile", "device": "desktop", "duration_sec": 176, "scroll_depth": 0.66}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:29:30Z", "page": "/products", "device": "desktop", "duration_sec": 21, "scroll_depth": 0.77}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:31:11Z", "page": "/cart", "device": "desktop", "duration_sec": 86, "scroll_depth": 0.7}
+{"event_type": "error", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:31:11Z", "page": "/cart", "device": "desktop", "error_code": 503, "error_msg": "Item out of stock"}
+{"event_type": "page_view", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:31:25Z", "page": "/profile", "device": "desktop", "duration_sec": 85, "scroll_depth": 0.12}
+{"event_type": "page_view", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:31:55Z", "page": "/products", "device": "desktop", "duration_sec": 277, "scroll_depth": 0.18}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T17:32:27Z", "page": "/dashboard", "device": "mobile", "duration_sec": 216, "scroll_depth": 0.19}
+{"event_type": "logout", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:35:17Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:35:59Z", "page": "/checkout", "device": "desktop", "duration_sec": 16, "scroll_depth": 0.14}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T17:39:11Z", "page": "/promotions", "device": "desktop", "duration_sec": 237, "scroll_depth": 0.56}
+{"event_type": "page_view", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:40:16Z", "page": "/profile", "device": "desktop", "duration_sec": 203, "scroll_depth": 0.9}
+{"event_type": "page_view", "user_id": "user_040", "session_id": "sess_001011", "timestamp": "2026-04-03T17:40:19Z", "page": "/orders", "device": "desktop", "duration_sec": 125, "scroll_depth": 1.0}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:40:27Z", "page": "/profile", "device": "desktop", "duration_sec": 230, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_015", "session_id": "sess_001073", "timestamp": "2026-04-03T17:40:37Z", "page": "/settings", "device": "tablet", "duration_sec": 189, "scroll_depth": 0.14}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:40:52Z", "page": "/promotions", "device": "desktop", "duration_sec": 159, "scroll_depth": 0.41}
+{"event_type": "login", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T17:41:03Z", "device": "mobile", "browser": "Edge", "country": "DE", "status": "success"}
+{"event_type": "login", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T17:41:43Z", "device": "mobile", "browser": "Firefox", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T17:44:37Z", "page": "/checkout", "device": "tablet", "duration_sec": 206, "scroll_depth": 0.66}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T17:45:23Z", "page": "/dashboard", "device": "desktop", "duration_sec": 62, "scroll_depth": 0.62}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001021", "timestamp": "2026-04-03T17:45:58Z", "page": "/profile", "device": "tablet", "duration_sec": 181, "scroll_depth": 0.99}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T17:47:14Z", "page": "/products", "device": "mobile", "duration_sec": 221, "scroll_depth": 0.96}
+{"event_type": "logout", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T17:47:38Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T17:47:42Z", "page": "/dashboard", "device": "mobile", "duration_sec": 241, "scroll_depth": 0.26}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:50:01Z", "page": "/cart", "device": "desktop", "duration_sec": 253, "scroll_depth": 0.56}
+{"event_type": "page_view", "user_id": "user_016", "session_id": "sess_001076", "timestamp": "2026-04-03T17:50:42Z", "page": "/products", "device": "mobile", "duration_sec": 38, "scroll_depth": 0.25}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:52:10Z", "page": "/settings", "device": "desktop", "duration_sec": 78, "scroll_depth": 0.56}
+{"event_type": "logout", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T17:52:21Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T17:55:48Z", "page": "/promotions", "device": "desktop", "duration_sec": 281, "scroll_depth": 0.56}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T17:56:46Z", "page": "/orders", "device": "mobile", "duration_sec": 119, "scroll_depth": 0.14}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T17:58:07Z", "page": "/help", "device": "desktop", "duration_sec": 214, "scroll_depth": 0.2}
+{"event_type": "page_view", "user_id": "user_012", "session_id": "sess_001022", "timestamp": "2026-04-03T17:59:34Z", "page": "/profile", "device": "desktop", "duration_sec": 300, "scroll_depth": 0.43}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001042", "timestamp": "2026-04-03T18:01:49Z", "page": "/products", "device": "mobile", "duration_sec": 252, "scroll_depth": 0.78}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T18:02:05Z", "page": "/cart", "device": "mobile", "duration_sec": 218, "scroll_depth": 0.89}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:03:15Z", "page": "/help", "device": "desktop", "duration_sec": 264, "scroll_depth": 0.84}
+{"event_type": "logout", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:03:18Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T18:03:59Z", "page": "/promotions", "device": "desktop", "duration_sec": 161, "scroll_depth": 0.9}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001044", "timestamp": "2026-04-03T18:05:20Z", "page": "/profile", "device": "mobile", "duration_sec": 257, "scroll_depth": 0.2}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001042", "timestamp": "2026-04-03T18:06:02Z", "page": "/dashboard", "device": "mobile", "duration_sec": 267, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:06:06Z", "page": "/orders", "device": "desktop", "duration_sec": 11, "scroll_depth": 0.64}
+{"event_type": "error", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:06:06Z", "page": "/orders", "device": "desktop", "error_code": 403, "error_msg": "Rate limit exceeded"}
+{"event_type": "login", "user_id": "user_022", "session_id": "sess_001042", "timestamp": "2026-04-03T18:07:14Z", "device": "mobile", "browser": "Firefox", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001002", "timestamp": "2026-04-03T18:07:15Z", "page": "/dashboard", "device": "desktop", "duration_sec": 227, "scroll_depth": 0.39}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001028", "timestamp": "2026-04-03T18:07:31Z", "page": "/products", "device": "desktop", "duration_sec": 117, "scroll_depth": 0.16}
+{"event_type": "login", "user_id": "user_002", "session_id": "sess_001028", "timestamp": "2026-04-03T18:08:00Z", "device": "desktop", "browser": "Chrome", "country": "US", "status": "success"}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:08:11Z", "page": "/checkout", "device": "desktop", "duration_sec": 18, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001042", "timestamp": "2026-04-03T18:08:13Z", "page": "/checkout", "device": "mobile", "duration_sec": 71, "scroll_depth": 0.98}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T18:10:21Z", "page": "/checkout", "device": "mobile", "duration_sec": 164, "scroll_depth": 0.16}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:10:22Z", "page": "/dashboard", "device": "desktop", "duration_sec": 231, "scroll_depth": 0.66}
+{"event_type": "login", "user_id": "user_007", "session_id": "sess_001044", "timestamp": "2026-04-03T18:11:28Z", "device": "mobile", "browser": "Edge", "country": "GB", "status": "success"}
+{"event_type": "login", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:14:55Z", "device": "desktop", "browser": "Chrome", "country": "AU", "status": "success"}
+{"event_type": "login", "user_id": "user_030", "session_id": "sess_001032", "timestamp": "2026-04-03T18:14:56Z", "device": "desktop", "browser": "Edge", "country": "US", "status": "success"}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T18:15:06Z", "page": "/orders", "device": "mobile", "duration_sec": 247, "scroll_depth": 0.31}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:15:36Z", "page": "/checkout", "device": "desktop", "duration_sec": 83, "scroll_depth": 0.48}
+{"event_type": "page_view", "user_id": "user_014", "session_id": "sess_001064", "timestamp": "2026-04-03T18:18:31Z", "page": "/orders", "device": "desktop", "duration_sec": 19, "scroll_depth": 0.81}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T18:18:36Z", "page": "/help", "device": "mobile", "duration_sec": 29, "scroll_depth": 0.6}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001008", "timestamp": "2026-04-03T18:19:33Z", "page": "/search", "device": "desktop", "duration_sec": 26, "scroll_depth": 0.39}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:19:37Z", "page": "/help", "device": "desktop", "duration_sec": 282, "scroll_depth": 0.8}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T18:20:00Z", "page": "/help", "device": "mobile", "duration_sec": 205, "scroll_depth": 0.28}
+{"event_type": "page_view", "user_id": "user_028", "session_id": "sess_001008", "timestamp": "2026-04-03T18:20:32Z", "page": "/promotions", "device": "desktop", "duration_sec": 118, "scroll_depth": 0.24}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:21:12Z", "page": "/checkout", "device": "desktop", "duration_sec": 248, "scroll_depth": 0.73}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:21:13Z", "page": "/settings", "device": "desktop", "duration_sec": 280, "scroll_depth": 0.29}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:21:41Z", "page": "/promotions", "device": "desktop", "duration_sec": 18, "scroll_depth": 0.51}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:21:44Z", "page": "/profile", "device": "desktop", "duration_sec": 61, "scroll_depth": 0.37}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:22:12Z", "page": "/search", "device": "desktop", "duration_sec": 169, "scroll_depth": 0.41}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T18:22:16Z", "page": "/promotions", "device": "mobile", "duration_sec": 46, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:22:26Z", "page": "/cart", "device": "desktop", "duration_sec": 251, "scroll_depth": 0.75}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001044", "timestamp": "2026-04-03T18:24:27Z", "page": "/cart", "device": "mobile", "duration_sec": 114, "scroll_depth": 0.56}
+{"event_type": "logout", "user_id": "user_030", "session_id": "sess_001032", "timestamp": "2026-04-03T18:26:02Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "logout", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:26:14Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "logout", "user_id": "user_002", "session_id": "sess_001028", "timestamp": "2026-04-03T18:27:21Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:27:22Z", "page": "/help", "device": "desktop", "duration_sec": 105, "scroll_depth": 0.98}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001070", "timestamp": "2026-04-03T18:27:51Z", "page": "/dashboard", "device": "mobile", "duration_sec": 17, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:28:34Z", "page": "/promotions", "device": "desktop", "duration_sec": 72, "scroll_depth": 0.29}
+{"event_type": "logout", "user_id": "user_028", "session_id": "sess_001008", "timestamp": "2026-04-03T18:28:48Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_007", "session_id": "sess_001044", "timestamp": "2026-04-03T18:29:07Z", "page": "/orders", "device": "mobile", "duration_sec": 271, "scroll_depth": 0.22}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:29:24Z", "page": "/promotions", "device": "desktop", "duration_sec": 242, "scroll_depth": 0.82}
+{"event_type": "logout", "user_id": "user_007", "session_id": "sess_001044", "timestamp": "2026-04-03T18:29:38Z", "device": "mobile", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_002", "session_id": "sess_001028", "timestamp": "2026-04-03T18:29:39Z", "page": "/profile", "device": "desktop", "duration_sec": 92, "scroll_depth": 0.85}
+{"event_type": "logout", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:31:14Z", "device": "desktop", "reason": "inactivity"}
+{"event_type": "login", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:33:43Z", "device": "desktop", "browser": "Safari", "country": "IN", "status": "success"}
+{"event_type": "login", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:36:05Z", "device": "desktop", "browser": "Edge", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001032", "timestamp": "2026-04-03T18:36:35Z", "page": "/promotions", "device": "desktop", "duration_sec": 122, "scroll_depth": 0.18}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001030", "timestamp": "2026-04-03T18:37:37Z", "page": "/checkout", "device": "desktop", "duration_sec": 171, "scroll_depth": 0.48}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001002", "timestamp": "2026-04-03T18:40:19Z", "page": "/profile", "device": "desktop", "duration_sec": 106, "scroll_depth": 0.42}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:44:49Z", "page": "/orders", "device": "desktop", "duration_sec": 249, "scroll_depth": 0.22}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:46:01Z", "page": "/orders", "device": "desktop", "duration_sec": 168, "scroll_depth": 0.89}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001032", "timestamp": "2026-04-03T18:46:27Z", "page": "/profile", "device": "desktop", "duration_sec": 131, "scroll_depth": 0.32}
+{"event_type": "login", "user_id": "user_028", "session_id": "sess_001008", "timestamp": "2026-04-03T18:47:41Z", "device": "desktop", "browser": "Chrome", "country": "CA", "status": "success"}
+{"event_type": "login", "user_id": "user_020", "session_id": "sess_001002", "timestamp": "2026-04-03T18:47:59Z", "device": "desktop", "browser": "Safari", "country": "DE", "status": "success"}
+{"event_type": "login", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T18:48:17Z", "device": "desktop", "browser": "Chrome", "country": "US", "status": "success"}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T18:48:42Z", "page": "/promotions", "device": "mobile", "duration_sec": 235, "scroll_depth": 0.66}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:48:46Z", "page": "/orders", "device": "desktop", "duration_sec": 48, "scroll_depth": 0.2}
+{"event_type": "error", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:48:46Z", "page": "/orders", "device": "desktop", "error_code": 502, "error_msg": "Session expired"}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T18:51:02Z", "page": "/checkout", "device": "desktop", "duration_sec": 35, "scroll_depth": 0.21}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T18:52:39Z", "page": "/checkout", "device": "desktop", "duration_sec": 160, "scroll_depth": 0.83}
+{"event_type": "logout", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T18:52:49Z", "device": "mobile", "reason": "inactivity"}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T18:55:08Z", "page": "/cart", "device": "desktop", "duration_sec": 163, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001032", "timestamp": "2026-04-03T18:55:13Z", "page": "/help", "device": "desktop", "duration_sec": 247, "scroll_depth": 0.85}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001032", "timestamp": "2026-04-03T18:57:59Z", "page": "/search", "device": "desktop", "duration_sec": 81, "scroll_depth": 0.92}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001042", "timestamp": "2026-04-03T18:58:16Z", "page": "/settings", "device": "mobile", "duration_sec": 27, "scroll_depth": 0.16}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001058", "timestamp": "2026-04-03T18:58:55Z", "page": "/profile", "device": "mobile", "duration_sec": 100, "scroll_depth": 0.29}
+{"event_type": "login", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T18:59:07Z", "device": "mobile", "browser": "Chrome", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T18:59:52Z", "page": "/settings", "device": "desktop", "duration_sec": 124, "scroll_depth": 0.28}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T19:00:12Z", "page": "/promotions", "device": "desktop", "duration_sec": 207, "scroll_depth": 0.2}
+{"event_type": "logout", "user_id": "user_022", "session_id": "sess_001042", "timestamp": "2026-04-03T19:00:48Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T19:02:17Z", "page": "/settings", "device": "desktop", "duration_sec": 257, "scroll_depth": 0.91}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T19:04:35Z", "page": "/cart", "device": "desktop", "duration_sec": 277, "scroll_depth": 0.95}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T19:04:37Z", "page": "/promotions", "device": "desktop", "duration_sec": 70, "scroll_depth": 0.77}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T19:10:35Z", "page": "/profile", "device": "desktop", "duration_sec": 104, "scroll_depth": 0.69}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T19:11:54Z", "page": "/settings", "device": "desktop", "duration_sec": 203, "scroll_depth": 0.54}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T19:12:14Z", "page": "/cart", "device": "desktop", "duration_sec": 21, "scroll_depth": 0.47}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:13:09Z", "page": "/checkout", "device": "mobile", "duration_sec": 59, "scroll_depth": 0.26}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:16:55Z", "page": "/settings", "device": "mobile", "duration_sec": 33, "scroll_depth": 0.54}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:19:05Z", "page": "/search", "device": "mobile", "duration_sec": 125, "scroll_depth": 0.37}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T19:19:38Z", "page": "/cart", "device": "desktop", "duration_sec": 180, "scroll_depth": 0.36}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:20:34Z", "page": "/orders", "device": "mobile", "duration_sec": 221, "scroll_depth": 0.53}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:21:53Z", "page": "/products", "device": "mobile", "duration_sec": 204, "scroll_depth": 0.83}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:23:30Z", "page": "/profile", "device": "mobile", "duration_sec": 193, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T19:24:44Z", "page": "/checkout", "device": "desktop", "duration_sec": 251, "scroll_depth": 0.21}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T19:26:21Z", "page": "/promotions", "device": "desktop", "duration_sec": 88, "scroll_depth": 0.19}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T19:28:47Z", "page": "/search", "device": "desktop", "duration_sec": 145, "scroll_depth": 0.24}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:31:56Z", "page": "/help", "device": "mobile", "duration_sec": 51, "scroll_depth": 0.31}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:35:24Z", "page": "/checkout", "device": "mobile", "duration_sec": 163, "scroll_depth": 0.68}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T19:35:30Z", "page": "/help", "device": "desktop", "duration_sec": 77, "scroll_depth": 0.73}
+{"event_type": "page_view", "user_id": "user_020", "session_id": "sess_001002", "timestamp": "2026-04-03T19:37:07Z", "page": "/cart", "device": "desktop", "duration_sec": 207, "scroll_depth": 0.81}
+{"event_type": "error", "user_id": "user_020", "session_id": "sess_001002", "timestamp": "2026-04-03T19:37:07Z", "page": "/cart", "device": "desktop", "error_code": 400, "error_msg": "Rate limit exceeded"}
+{"event_type": "page_view", "user_id": "user_005", "session_id": "sess_001010", "timestamp": "2026-04-03T19:37:57Z", "page": "/dashboard", "device": "desktop", "duration_sec": 274, "scroll_depth": 0.14}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T19:38:14Z", "page": "/profile", "device": "desktop", "duration_sec": 123, "scroll_depth": 0.72}
+{"event_type": "logout", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T19:38:56Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "logout", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T19:39:16Z", "device": "desktop", "reason": "session_timeout"}
+{"event_type": "logout", "user_id": "user_020", "session_id": "sess_001002", "timestamp": "2026-04-03T19:44:38Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T19:46:37Z", "page": "/checkout", "device": "desktop", "duration_sec": 127, "scroll_depth": 0.54}
+{"event_type": "error", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T19:46:37Z", "page": "/checkout", "device": "desktop", "error_code": 502, "error_msg": "Item out of stock"}
+{"event_type": "logout", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T19:47:09Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "login", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T19:49:51Z", "device": "desktop", "browser": "Edge", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:53:47Z", "page": "/dashboard", "device": "mobile", "duration_sec": 32, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T19:54:28Z", "page": "/products", "device": "mobile", "duration_sec": 203, "scroll_depth": 0.11}
+{"event_type": "page_view", "user_id": "user_025", "session_id": "sess_001072", "timestamp": "2026-04-03T19:54:37Z", "page": "/promotions", "device": "desktop", "duration_sec": 294, "scroll_depth": 0.97}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T19:54:43Z", "page": "/profile", "device": "desktop", "duration_sec": 16, "scroll_depth": 0.99}
+{"event_type": "login", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T19:57:44Z", "device": "tablet", "browser": "Chrome", "country": "US", "status": "success"}
+{"event_type": "login", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T19:58:44Z", "device": "tablet", "browser": "Safari", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001012", "timestamp": "2026-04-03T19:58:49Z", "page": "/cart", "device": "desktop", "duration_sec": 79, "scroll_depth": 0.69}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001069", "timestamp": "2026-04-03T19:59:36Z", "page": "/cart", "device": "desktop", "duration_sec": 121, "scroll_depth": 0.89}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:01:02Z", "page": "/settings", "device": "desktop", "duration_sec": 178, "scroll_depth": 0.15}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:01:17Z", "page": "/products", "device": "mobile", "duration_sec": 110, "scroll_depth": 0.32}
+{"event_type": "logout", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:03:10Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:03:40Z", "page": "/promotions", "device": "desktop", "duration_sec": 247, "scroll_depth": 0.62}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T20:05:07Z", "page": "/cart", "device": "tablet", "duration_sec": 235, "scroll_depth": 0.67}
+{"event_type": "login", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:05:15Z", "device": "desktop", "browser": "Chrome", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T20:05:16Z", "page": "/checkout", "device": "tablet", "duration_sec": 170, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:05:56Z", "page": "/orders", "device": "desktop", "duration_sec": 229, "scroll_depth": 0.76}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:07:13Z", "page": "/dashboard", "device": "desktop", "duration_sec": 272, "scroll_depth": 0.51}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:09:55Z", "page": "/settings", "device": "mobile", "duration_sec": 171, "scroll_depth": 0.18}
+{"event_type": "login", "user_id": "user_008", "session_id": "sess_001043", "timestamp": "2026-04-03T20:11:42Z", "device": "tablet", "browser": "Safari", "country": "AU", "status": "success"}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:16:50Z", "page": "/orders", "device": "desktop", "duration_sec": 125, "scroll_depth": 0.54}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:17:54Z", "page": "/promotions", "device": "desktop", "duration_sec": 136, "scroll_depth": 0.11}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T20:19:01Z", "page": "/cart", "device": "tablet", "duration_sec": 210, "scroll_depth": 0.66}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T20:19:19Z", "page": "/dashboard", "device": "tablet", "duration_sec": 233, "scroll_depth": 0.36}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:19:44Z", "page": "/search", "device": "desktop", "duration_sec": 204, "scroll_depth": 0.91}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T20:20:03Z", "page": "/orders", "device": "tablet", "duration_sec": 104, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:22:51Z", "page": "/orders", "device": "desktop", "duration_sec": 155, "scroll_depth": 0.36}
+{"event_type": "error", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:22:51Z", "page": "/orders", "device": "desktop", "error_code": 502, "error_msg": "Item out of stock"}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:24:14Z", "page": "/promotions", "device": "mobile", "duration_sec": 207, "scroll_depth": 0.41}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T20:24:35Z", "page": "/search", "device": "tablet", "duration_sec": 199, "scroll_depth": 0.14}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:25:37Z", "page": "/help", "device": "tablet", "duration_sec": 216, "scroll_depth": 0.31}
+{"event_type": "logout", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:26:01Z", "device": "mobile", "reason": "inactivity"}
+{"event_type": "login", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:26:30Z", "device": "mobile", "browser": "Firefox", "country": "IN", "status": "success"}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T20:28:01Z", "page": "/search", "device": "tablet", "duration_sec": 96, "scroll_depth": 0.51}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:29:31Z", "page": "/orders", "device": "tablet", "duration_sec": 20, "scroll_depth": 0.16}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:29:32Z", "page": "/dashboard", "device": "desktop", "duration_sec": 245, "scroll_depth": 0.62}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:30:14Z", "page": "/profile", "device": "tablet", "duration_sec": 119, "scroll_depth": 0.23}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:30:24Z", "page": "/checkout", "device": "tablet", "duration_sec": 38, "scroll_depth": 0.41}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:31:55Z", "page": "/search", "device": "mobile", "duration_sec": 16, "scroll_depth": 0.41}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:32:04Z", "page": "/products", "device": "desktop", "duration_sec": 147, "scroll_depth": 0.33}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:32:06Z", "page": "/promotions", "device": "tablet", "duration_sec": 212, "scroll_depth": 0.84}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001043", "timestamp": "2026-04-03T20:32:36Z", "page": "/promotions", "device": "tablet", "duration_sec": 39, "scroll_depth": 0.19}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001043", "timestamp": "2026-04-03T20:33:13Z", "page": "/promotions", "device": "tablet", "duration_sec": 103, "scroll_depth": 0.97}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:34:54Z", "page": "/products", "device": "desktop", "duration_sec": 179, "scroll_depth": 0.17}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:35:41Z", "page": "/products", "device": "tablet", "duration_sec": 41, "scroll_depth": 0.81}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:35:41Z", "page": "/dashboard", "device": "mobile", "duration_sec": 68, "scroll_depth": 0.68}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:36:46Z", "page": "/cart", "device": "desktop", "duration_sec": 181, "scroll_depth": 0.15}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T20:36:55Z", "page": "/cart", "device": "tablet", "duration_sec": 81, "scroll_depth": 0.25}
+{"event_type": "page_view", "user_id": "user_008", "session_id": "sess_001043", "timestamp": "2026-04-03T20:37:22Z", "page": "/cart", "device": "tablet", "duration_sec": 185, "scroll_depth": 0.24}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:39:03Z", "page": "/products", "device": "desktop", "duration_sec": 180, "scroll_depth": 0.58}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:39:34Z", "page": "/products", "device": "mobile", "duration_sec": 300, "scroll_depth": 0.78}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001050", "timestamp": "2026-04-03T20:40:20Z", "page": "/cart", "device": "mobile", "duration_sec": 213, "scroll_depth": 0.81}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:41:12Z", "page": "/settings", "device": "desktop", "duration_sec": 95, "scroll_depth": 0.6}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:42:18Z", "page": "/promotions", "device": "desktop", "duration_sec": 18, "scroll_depth": 0.36}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:43:19Z", "page": "/orders", "device": "desktop", "duration_sec": 210, "scroll_depth": 0.15}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T20:44:07Z", "page": "/settings", "device": "tablet", "duration_sec": 250, "scroll_depth": 0.91}
+{"event_type": "logout", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:44:15Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_032", "session_id": "sess_001027", "timestamp": "2026-04-03T20:47:37Z", "page": "/help", "device": "desktop", "duration_sec": 124, "scroll_depth": 0.93}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:48:08Z", "page": "/promotions", "device": "mobile", "duration_sec": 263, "scroll_depth": 0.67}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:48:30Z", "page": "/promotions", "device": "mobile", "duration_sec": 262, "scroll_depth": 0.91}
+{"event_type": "login", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T20:48:36Z", "device": "tablet", "browser": "Firefox", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001025", "timestamp": "2026-04-03T20:49:03Z", "page": "/products", "device": "desktop", "duration_sec": 200, "scroll_depth": 0.45}
+{"event_type": "login", "user_id": "user_030", "session_id": "sess_001025", "timestamp": "2026-04-03T20:49:49Z", "device": "desktop", "browser": "Edge", "country": "DE", "status": "success"}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T20:50:24Z", "page": "/settings", "device": "mobile", "duration_sec": 248, "scroll_depth": 0.85}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001025", "timestamp": "2026-04-03T20:52:16Z", "page": "/dashboard", "device": "desktop", "duration_sec": 96, "scroll_depth": 0.5}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:54:10Z", "page": "/settings", "device": "tablet", "duration_sec": 149, "scroll_depth": 0.79}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T20:57:08Z", "page": "/cart", "device": "tablet", "duration_sec": 108, "scroll_depth": 0.1}
+{"event_type": "logout", "user_id": "user_008", "session_id": "sess_001043", "timestamp": "2026-04-03T20:57:48Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T20:58:23Z", "page": "/promotions", "device": "tablet", "duration_sec": 205, "scroll_depth": 0.27}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T20:58:37Z", "page": "/products", "device": "desktop", "duration_sec": 82, "scroll_depth": 0.69}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T20:58:42Z", "page": "/help", "device": "tablet", "duration_sec": 189, "scroll_depth": 0.46}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T21:01:05Z", "page": "/profile", "device": "tablet", "duration_sec": 280, "scroll_depth": 0.86}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T21:05:09Z", "page": "/dashboard", "device": "desktop", "duration_sec": 83, "scroll_depth": 0.85}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T21:05:51Z", "page": "/promotions", "device": "mobile", "duration_sec": 278, "scroll_depth": 0.65}
+{"event_type": "logout", "user_id": "user_030", "session_id": "sess_001025", "timestamp": "2026-04-03T21:06:58Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T21:08:53Z", "page": "/search", "device": "tablet", "duration_sec": 49, "scroll_depth": 0.23}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T21:12:31Z", "page": "/products", "device": "tablet", "duration_sec": 167, "scroll_depth": 0.64}
+{"event_type": "page_view", "user_id": "user_018", "session_id": "sess_001023", "timestamp": "2026-04-03T21:15:42Z", "page": "/search", "device": "desktop", "duration_sec": 230, "scroll_depth": 0.75}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T21:24:23Z", "page": "/search", "device": "tablet", "duration_sec": 11, "scroll_depth": 0.36}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T21:25:39Z", "page": "/search", "device": "mobile", "duration_sec": 297, "scroll_depth": 0.63}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T21:27:25Z", "page": "/settings", "device": "mobile", "duration_sec": 26, "scroll_depth": 0.65}
+{"event_type": "login", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T21:28:55Z", "device": "mobile", "browser": "Chrome", "country": "US", "status": "success"}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T21:28:55Z", "page": "/orders", "device": "tablet", "duration_sec": 292, "scroll_depth": 0.18}
+{"event_type": "logout", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T21:29:53Z", "device": "mobile", "reason": "session_timeout"}
+{"event_type": "page_view", "user_id": "user_006", "session_id": "sess_001014", "timestamp": "2026-04-03T21:31:54Z", "page": "/dashboard", "device": "tablet", "duration_sec": 260, "scroll_depth": 0.59}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T21:33:06Z", "page": "/help", "device": "mobile", "duration_sec": 236, "scroll_depth": 0.51}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T21:33:34Z", "page": "/dashboard", "device": "mobile", "duration_sec": 207, "scroll_depth": 0.99}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001025", "timestamp": "2026-04-03T21:34:49Z", "page": "/products", "device": "desktop", "duration_sec": 225, "scroll_depth": 0.3}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001025", "timestamp": "2026-04-03T21:39:25Z", "page": "/settings", "device": "desktop", "duration_sec": 96, "scroll_depth": 0.68}
+{"event_type": "page_view", "user_id": "user_001", "session_id": "sess_001065", "timestamp": "2026-04-03T21:47:17Z", "page": "/dashboard", "device": "mobile", "duration_sec": 50, "scroll_depth": 0.88}
+{"event_type": "logout", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T21:48:24Z", "device": "tablet", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_030", "session_id": "sess_001020", "timestamp": "2026-04-03T21:50:27Z", "page": "/promotions", "device": "tablet", "duration_sec": 295, "scroll_depth": 0.81}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T21:51:28Z", "page": "/settings", "device": "tablet", "duration_sec": 152, "scroll_depth": 0.25}
+{"event_type": "login", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T21:59:34Z", "device": "desktop", "browser": "Edge", "country": "DE", "status": "success"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:06:58Z", "page": "/orders", "device": "desktop", "duration_sec": 277, "scroll_depth": 0.67}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:12:02Z", "page": "/profile", "device": "desktop", "duration_sec": 17, "scroll_depth": 0.66}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:16:09Z", "page": "/search", "device": "desktop", "duration_sec": 276, "scroll_depth": 0.88}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:21:17Z", "page": "/search", "device": "desktop", "duration_sec": 141, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T22:28:09Z", "page": "/orders", "device": "mobile", "duration_sec": 10, "scroll_depth": 0.75}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:29:49Z", "page": "/profile", "device": "desktop", "duration_sec": 128, "scroll_depth": 0.76}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T22:32:10Z", "page": "/orders", "device": "mobile", "duration_sec": 48, "scroll_depth": 0.34}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:33:21Z", "page": "/promotions", "device": "desktop", "duration_sec": 97, "scroll_depth": 0.38}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T22:33:48Z", "page": "/dashboard", "device": "mobile", "duration_sec": 30, "scroll_depth": 0.27}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:38:40Z", "page": "/dashboard", "device": "desktop", "duration_sec": 67, "scroll_depth": 0.74}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T22:39:58Z", "page": "/search", "device": "mobile", "duration_sec": 32, "scroll_depth": 0.72}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T22:40:45Z", "page": "/promotions", "device": "mobile", "duration_sec": 271, "scroll_depth": 0.98}
+{"event_type": "logout", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:42:59Z", "device": "desktop", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:43:28Z", "page": "/help", "device": "desktop", "duration_sec": 184, "scroll_depth": 0.3}
+{"event_type": "login", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T22:49:49Z", "device": "mobile", "browser": "Safari", "country": "SG", "status": "success"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:53:04Z", "page": "/dashboard", "device": "desktop", "duration_sec": 11, "scroll_depth": 0.47}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:54:38Z", "page": "/products", "device": "desktop", "duration_sec": 71, "scroll_depth": 0.44}
+{"event_type": "page_view", "user_id": "user_022", "session_id": "sess_001038", "timestamp": "2026-04-03T22:55:33Z", "page": "/profile", "device": "tablet", "duration_sec": 176, "scroll_depth": 0.16}
+{"event_type": "page_view", "user_id": "user_013", "session_id": "sess_001013", "timestamp": "2026-04-03T22:56:19Z", "page": "/settings", "device": "mobile", "duration_sec": 151, "scroll_depth": 0.52}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:57:07Z", "page": "/promotions", "device": "desktop", "duration_sec": 99, "scroll_depth": 0.33}
+{"event_type": "logout", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T22:58:22Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_031", "session_id": "sess_001024", "timestamp": "2026-04-03T22:59:51Z", "page": "/dashboard", "device": "desktop", "duration_sec": 234, "scroll_depth": 0.44}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:00:43Z", "page": "/orders", "device": "mobile", "duration_sec": 256, "scroll_depth": 0.7}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T23:03:25Z", "page": "/cart", "device": "mobile", "duration_sec": 23, "scroll_depth": 0.69}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:07:09Z", "page": "/help", "device": "mobile", "duration_sec": 207, "scroll_depth": 0.46}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:09:49Z", "page": "/help", "device": "mobile", "duration_sec": 237, "scroll_depth": 0.2}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:12:38Z", "page": "/checkout", "device": "mobile", "duration_sec": 211, "scroll_depth": 0.21}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T23:21:20Z", "page": "/products", "device": "mobile", "duration_sec": 210, "scroll_depth": 0.98}
+{"event_type": "login", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:27:12Z", "device": "mobile", "browser": "Edge", "country": "GB", "status": "success"}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:30:42Z", "page": "/search", "device": "mobile", "duration_sec": 212, "scroll_depth": 0.99}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:31:14Z", "page": "/profile", "device": "mobile", "duration_sec": 73, "scroll_depth": 0.13}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:31:43Z", "page": "/dashboard", "device": "mobile", "duration_sec": 18, "scroll_depth": 0.97}
+{"event_type": "logout", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:38:43Z", "device": "mobile", "reason": "user_initiated"}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T23:40:42Z", "page": "/search", "device": "mobile", "duration_sec": 130, "scroll_depth": 0.24}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:47:59Z", "page": "/promotions", "device": "mobile", "duration_sec": 91, "scroll_depth": 0.16}
+{"event_type": "page_view", "user_id": "user_029", "session_id": "sess_001045", "timestamp": "2026-04-03T23:48:45Z", "page": "/settings", "device": "mobile", "duration_sec": 144, "scroll_depth": 0.78}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T23:50:14Z", "page": "/help", "device": "mobile", "duration_sec": 75, "scroll_depth": 0.82}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T23:56:43Z", "page": "/search", "device": "mobile", "duration_sec": 288, "scroll_depth": 0.89}
+{"event_type": "page_view", "user_id": "user_009", "session_id": "sess_001062", "timestamp": "2026-04-03T23:57:29Z", "page": "/search", "device": "mobile", "duration_sec": 269, "scroll_depth": 0.82}

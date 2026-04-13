@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "clickstream-analytics": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "-u",
+        "/Users/bitan/Documents/Work/AI/mcp-server/project2/clickstream-mcp/src/server.py",
+        "--local"
+      ]
+    }
+  }
+}
